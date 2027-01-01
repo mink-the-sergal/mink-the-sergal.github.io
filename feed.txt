@@ -1,0 +1,2 @@
+# Mink live feed - one command per line, newest at the bottom.
+# SAY:<text>  GOTO:<display name>  VOICE:<n>  MEOW  SLEEP  WAKE  TYPING
